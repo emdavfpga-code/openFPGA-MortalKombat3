@@ -9,6 +9,27 @@ An openFPGA core for the Analogue Pocket that runs Midway's **Wolf Unit** arcade
 
 Both appear on the Pocket under **Arcade > Mortal Kombat 3**. Tested on hardware: full speed, sound, CMOS saves, DIP switch menus.
 
+## Supported hacks
+These hacks run on the v0.1.0 core as it is, with no core update needed. Each one has been run on a Pocket.
+
+| Hack | Version | ROM zips needed | ROM file |
+|---|---|---|---|
+| Ultimate Mortal Kombat 3 Plus (Beta 1) | 2019-09-21 | `umk3pb1.zip` + `umk3.zip` | `umk3pb1.rom` |
+| Ultimate Mortal Kombat 3 Tournament Edition | 2.0.042 | `umk3te42.zip` + `umk3.zip` | `umk3te42.rom` |
+| Ultimate Mortal Kombat 3 Ultimate Cup | 2021-04-30 | `umk3uc.zip` + `umk3.zip` | `umk3uc.rom` |
+
+<img src="images/umk3-plus-title.png" width="32%" alt="UMK3 Plus title">
+<img src="images/umk3-plus-modes.png" width="32%" alt="UMK3 Plus mode menu">
+<img src="images/umk3-plus-tournament.png" width="32%" alt="UMK3 Plus, Tournament Kombat">
+
+1. Install the core first (see below).
+2. Download [UMK3.Hack.Pack.v1.zip](https://github.com/emdavfpga-code/openFPGA-MortalKombat3/raw/main/hacks/UMK3.Hack.Pack.v1.zip) and unzip it onto the root of your SD card. It has the game entries and build recipes, no ROMs.
+3. Build each ROM file from your own zips: follow `Assets/wolfunit/common/README-hacks.txt`.
+
+Tournament Edition is distributed as IPS patches. Apply them to your own `umk3` set and zip the six patched chips (u54, u63, u118 to u121) as `umk3te42.zip`.
+
+Each hack has its own save file. Other versions may work but have not been tried. The hacks are the work of their own authors.
+
 ## Install
 1. Download the latest zip from **Releases** and unzip it onto the root of your SD card.
 2. Build the ROM files from your own MAME zips: follow `Assets/wolfunit/common/README.txt` (a small Python 3 tool is included in `rom_builder`).
